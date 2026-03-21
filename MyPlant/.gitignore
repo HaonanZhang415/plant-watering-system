@@ -1,0 +1,50 @@
+# Xcode
+#
+# gitignore contributors: remember to update the values below if you switch to a different IDE
+# Xcode 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 and later
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Qlstephen (for preview images)
+.qlstephen
+
+# Finder (macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode build results
+build/
+DerivedData/
+*.hmap
+
+# CocoaPods
+Pods/
+*.podspec
+.cocoapods/
+
+# Accio dependency management
+Dependencies/
+.accio/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code Injection
+iOSInjectionProject/
+
+# Simulator
+.simulator/
