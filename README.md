@@ -4,7 +4,7 @@ A simple and intuitive app to track and manage your plant watering routines. Nev
 
 ## Overview
 
-MyPlant helps you keep track of when to water each of your plants based on their specific needs. The app organizes your plants by type and provides reminders and watering schedules for optimal plant health.
+MyPlant is an iOS app that helps you keep track of when to water each of your plants based on their specific needs. The app organizes your plants by type and provides reminders and watering schedules for optimal plant health.
 
 ## Features
 
@@ -21,64 +21,67 @@ MyPlant helps you keep track of when to water each of your plants based on their
 | **Succulents** | Every 2-3 weeks | Let soil dry out between waterings |
 | **Cacti** | Every 4-6 weeks | Minimal water needed; water less in winter |
 | **Pothos (Devil's Ivy)** | Weekly | Keep soil consistently moist but not waterlogged |
-| **Snake Plant** | Every 2-3 weeks | Drought tolerant; prefers dry conditions |
+| **Snake Plant** | Monthly | Drought tolerant; prefers dry conditions |
 | **Spider Plant** | 1-2 times per week | Prefers evenly moist soil |
 | **Monstera** | Weekly | Allow top soil to dry slightly between waterings |
-| **ZZ Plant** | Every 2-3 weeks | Very drought tolerant; minimal care needed |
+| **ZZ Plant** | Monthly | Very drought tolerant; minimal care needed |
 | **Fern** | 2-3 times per week | Prefers consistently moist soil |
 | **Orchid** | Once weekly | Special orchid bark; airflow is important |
 | **Aloe Vera** | Every 3-4 weeks | Drought resistant; avoid overwatering |
+| **Ficus Lyrata** | Weekly | Benefits from bright indirect light |
 
-## Installation
+### Requirements
+- iOS 14.0 or later
+- iPhone or iPad
 
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/plant-watering-system.git
-
-# Navigate to project directory
-cd plant-watering-system
-
-# Install dependencies
-npm install
-
-# Start the application
-npm start
-```
+### Setup
+1. Download and install Xcode from the App Store
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/plant-watering-system.git
+   ```
+3. Open the project in Xcode and build to your iOS device or simulator
 
 ## Usage
 
-1. **Add a Plant**: Click "Add Plant" to create a new plant entry
+1. **Add a Plant**: Tap the "+" button to create a new plant entry
 2. **Select Plant Type**: Choose from the list of supported plants or create a custom type
 3. **Set Location**: Record where the plant is located in your home
 4. **View Schedule**: Check when your plant needs to be watered next
-5. **Log Watering**: Mark plants as watered with a quick tap
-6. **Check History**: Review your watering history anytime
+5. **Log Watering**: Tap the checkmark to mark plants as watered
+6. **View Notifications**: Receive reminders when it's time to water
+7. **Check History**: Swipe to review your watering history anytime
 
 ## Project Structure
 
 ```
 plant-watering-system/
 ├── README.md
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── utils/
-│   └── App.js
-├── public/
-├── package.json
-└── .gitignore
+├── MyPlant/
+│   ├── MyPlant.xcodeproj/
+│   ├── MyPlant/
+│   │   ├── App/
+│   │   ├── Models/
+│   │   ├── Views/
+│   │   ├── ViewModels/
+│   │   ├── Services/
+│   │   └── MyPlantApp.swift
+│   └── MyPlantTests/
+├── .gitignore
+└── .gitattributes
 ```
 
-## Technologies (Planned)
+## Technologies
 
-- React (or Vue.js)
-- Firebase/Supabase for backend
-- Local storage for offline support
-- Express.js for API (optional)
+- **Swift** and **SwiftUI** for iOS development
+- **MVVM** (Model-View-ViewModel) architecture
+- **CoreData** for local data persistence
+- **UserNotifications** framework for reminders
+- **Firebase** or **REST API** for backend (optional)
 
 ## Future Enhancements
 
-- [ ] Mobile app version (React Native)
+- [ ] iPad app with split-screen support
 - [ ] Push notifications for watering reminders
 - [ ] Photo gallery for each plant
 - [ ] Watering tips and care guides
