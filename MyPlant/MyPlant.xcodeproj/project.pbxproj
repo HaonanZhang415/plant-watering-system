@@ -5,39 +5,40 @@
 	};
 	objectVersion = 56;
 	objects = {
+
 /* Begin PBXBuildFile section */
-		DA0001 /* MyPlantApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000002; };
-		DA0003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000004; };
-		DA0005 /* AddPlantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000006; };
-		DA0007 /* PlantDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000008; };
-		DA0009 /* PlantListItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000010; };
-		DA0011 /* Plant.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000012; };
-		DA0013 /* PlantViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000014; };
-		DA0015 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000016; };
-		DA0017 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000018; };
-		DA0019 /* MyPlant.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = DA000020; };
-		DA0021 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DA000022; };
-		DA0040 /* CareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000041; };
-		DA0042 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000043; };
-		DA0050 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DA000050; };
+		DA0001 /* MyPlant/MyPlantApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000002 /* MyPlant/MyPlantApp.swift */; };
+		DA0003 /* MyPlant/Views/ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000004 /* MyPlant/Views/ContentView.swift */; };
+		DA0005 /* MyPlant/Views/AddPlantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000006 /* MyPlant/Views/AddPlantView.swift */; };
+		DA0007 /* MyPlant/Views/PlantDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000008 /* MyPlant/Views/PlantDetailView.swift */; };
+		DA0009 /* MyPlant/Views/PlantListItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000010 /* MyPlant/Views/PlantListItemView.swift */; };
+		DA0011 /* MyPlant/Models/Plant.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000012 /* MyPlant/Models/Plant.swift */; };
+		DA0013 /* MyPlant/ViewModels/PlantViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000014 /* MyPlant/ViewModels/PlantViewModel.swift */; };
+		DA0015 /* MyPlant/Services/CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000016 /* MyPlant/Services/CoreDataManager.swift */; };
+		DA0017 /* MyPlant/Services/NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000018 /* MyPlant/Services/NotificationManager.swift */; };
+		DA0019 /* MyPlant/MyPlant.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = DA000020 /* MyPlant/MyPlant.xcdatamodeld */; };
+		DA0021 /* MyPlant/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DA000022 /* MyPlant/Assets.xcassets */; };
+		DA0040 /* MyPlant/Views/CareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000041 /* MyPlant/Views/CareView.swift */; };
+		DA0042 /* MyPlant/Views/MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000043 /* MyPlant/Views/MainView.swift */; };
+		DA0050 /* MyPlant/LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DA000050 /* MyPlant/LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		DA000002 /* MyPlant/MyPlantApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/MyPlantApp.swift; sourceTree = SOURCE_ROOT; };
+		DA000004 /* MyPlant/Views/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/ContentView.swift; sourceTree = SOURCE_ROOT; };
+		DA000006 /* MyPlant/Views/AddPlantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/AddPlantView.swift; sourceTree = SOURCE_ROOT; };
+		DA000008 /* MyPlant/Views/PlantDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/PlantDetailView.swift; sourceTree = SOURCE_ROOT; };
+		DA000010 /* MyPlant/Views/PlantListItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/PlantListItemView.swift; sourceTree = SOURCE_ROOT; };
+		DA000012 /* MyPlant/Models/Plant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Models/Plant.swift; sourceTree = SOURCE_ROOT; };
+		DA000014 /* MyPlant/ViewModels/PlantViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/ViewModels/PlantViewModel.swift; sourceTree = SOURCE_ROOT; };
+		DA000016 /* MyPlant/Services/CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Services/CoreDataManager.swift; sourceTree = SOURCE_ROOT; };
+		DA000018 /* MyPlant/Services/NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Services/NotificationManager.swift; sourceTree = SOURCE_ROOT; };
+		DA000022 /* MyPlant/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = MyPlant/Assets.xcassets; sourceTree = SOURCE_ROOT; };
 		DA000023 /* MyPlant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyPlant.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		DA000002 /* MyPlantApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/MyPlantApp.swift; sourceTree = SOURCE_ROOT; };
-		DA000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/ContentView.swift; sourceTree = SOURCE_ROOT; };
-		DA000006 /* AddPlantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/AddPlantView.swift; sourceTree = SOURCE_ROOT; };
-		DA000008 /* PlantDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/PlantDetailView.swift; sourceTree = SOURCE_ROOT; };
-		DA000010 /* PlantListItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/PlantListItemView.swift; sourceTree = SOURCE_ROOT; };
-		DA000012 /* Plant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Models/Plant.swift; sourceTree = SOURCE_ROOT; };
-		DA000014 /* PlantViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/ViewModels/PlantViewModel.swift; sourceTree = SOURCE_ROOT; };
-		DA000016 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Services/CoreDataManager.swift; sourceTree = SOURCE_ROOT; };
-		DA000018 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Services/NotificationManager.swift; sourceTree = SOURCE_ROOT; };
-		DA000020 /* MyPlant.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodeld; path = MyPlant/MyPlant.xcdatamodeld; sourceTree = SOURCE_ROOT; };
-		DA000022 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = MyPlant/Assets.xcassets; sourceTree = SOURCE_ROOT; };
-		DA000041 /* CareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/CareView.swift; sourceTree = SOURCE_ROOT; };
-		DA000043 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/MainView.swift; sourceTree = SOURCE_ROOT; };
-		DA000050 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = MyPlant/LaunchScreen.storyboard; sourceTree = SOURCE_ROOT; };
+		DA000041 /* MyPlant/Views/CareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/CareView.swift; sourceTree = SOURCE_ROOT; };
+		DA000042 /* MyPlant.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = MyPlant.xcdatamodel; sourceTree = "<group>"; };
+		DA000043 /* MyPlant/Views/MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/MainView.swift; sourceTree = SOURCE_ROOT; };
+		DA000050 /* MyPlant/LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = MyPlant/LaunchScreen.storyboard; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,22 +55,22 @@
 		DA000025 = {
 			isa = PBXGroup;
 			children = (
-				DA000026,
-				DA000027,
+				DA000026 /* MyPlant */,
+				DA000027 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
 		DA000026 /* MyPlant */ = {
 			isa = PBXGroup;
 			children = (
-				DA000002,
-				DA000028,
-				DA000029,
-				DA000030,
-				DA000031,
-				DA000020,
-				DA000022,
-				DA000050,
+				DA000002 /* MyPlant/MyPlantApp.swift */,
+				DA000028 /* Views */,
+				DA000029 /* Models */,
+				DA000030 /* ViewModels */,
+				DA000031 /* Services */,
+				DA000020 /* MyPlant/MyPlant.xcdatamodeld */,
+				DA000022 /* MyPlant/Assets.xcassets */,
+				DA000050 /* MyPlant/LaunchScreen.storyboard */,
 			);
 			path = MyPlant;
 			sourceTree = SOURCE_ROOT;
@@ -77,7 +78,7 @@
 		DA000027 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				DA000023,
+				DA000023 /* MyPlant.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -85,12 +86,12 @@
 		DA000028 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				DA000004,
-				DA000006,
-				DA000008,
-				DA000010,
-				DA000041,
-				DA000043,
+				DA000004 /* MyPlant/Views/ContentView.swift */,
+				DA000006 /* MyPlant/Views/AddPlantView.swift */,
+				DA000008 /* MyPlant/Views/PlantDetailView.swift */,
+				DA000010 /* MyPlant/Views/PlantListItemView.swift */,
+				DA000041 /* MyPlant/Views/CareView.swift */,
+				DA000043 /* MyPlant/Views/MainView.swift */,
 			);
 			path = Views;
 			sourceTree = SOURCE_ROOT;
@@ -98,7 +99,7 @@
 		DA000029 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				DA000012,
+				DA000012 /* MyPlant/Models/Plant.swift */,
 			);
 			path = Models;
 			sourceTree = SOURCE_ROOT;
@@ -106,7 +107,7 @@
 		DA000030 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
-				DA000014,
+				DA000014 /* MyPlant/ViewModels/PlantViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = SOURCE_ROOT;
@@ -114,8 +115,8 @@
 		DA000031 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				DA000016,
-				DA000018,
+				DA000016 /* MyPlant/Services/CoreDataManager.swift */,
+				DA000018 /* MyPlant/Services/NotificationManager.swift */,
 			);
 			path = Services;
 			sourceTree = SOURCE_ROOT;
@@ -125,11 +126,11 @@
 /* Begin PBXNativeTarget section */
 		DA000032 /* MyPlant */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = DA000033;
+			buildConfigurationList = DA000033 /* Build configuration list for PBXNativeTarget "MyPlant" */;
 			buildPhases = (
-				DA000034,
-				DA000024,
-				DA000035,
+				DA000034 /* Sources */,
+				DA000024 /* Frameworks */,
+				DA000035 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -137,7 +138,7 @@
 			);
 			name = MyPlant;
 			productName = MyPlant;
-			productReference = DA000023;
+			productReference = DA000023 /* MyPlant.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -154,7 +155,7 @@
 					};
 				};
 			};
-			buildConfigurationList = DA000037;
+			buildConfigurationList = DA000037 /* Build configuration list for PBXProject "MyPlant" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -163,11 +164,11 @@
 				Base,
 			);
 			mainGroup = DA000025;
-			productRefGroup = DA000027;
+			productRefGroup = DA000027 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				DA000032,
+				DA000032 /* MyPlant */,
 			);
 		};
 /* End PBXProject section */
@@ -177,8 +178,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DA0021,
-				DA0050,
+				DA0021 /* MyPlant/Assets.xcassets in Resources */,
+				DA0050 /* MyPlant/LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -189,18 +190,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DA0001,
-				DA0003,
-				DA0005,
-				DA0007,
-				DA0009,
-				DA0011,
-				DA0013,
-				DA0015,
-				DA0017,
-				DA0019,
-				DA0040,
-				DA0042,
+				DA0001 /* MyPlant/MyPlantApp.swift in Sources */,
+				DA0003 /* MyPlant/Views/ContentView.swift in Sources */,
+				DA0005 /* MyPlant/Views/AddPlantView.swift in Sources */,
+				DA0007 /* MyPlant/Views/PlantDetailView.swift in Sources */,
+				DA0009 /* MyPlant/Views/PlantListItemView.swift in Sources */,
+				DA0011 /* MyPlant/Models/Plant.swift in Sources */,
+				DA0013 /* MyPlant/ViewModels/PlantViewModel.swift in Sources */,
+				DA0015 /* MyPlant/Services/CoreDataManager.swift in Sources */,
+				DA0017 /* MyPlant/Services/NotificationManager.swift in Sources */,
+				DA0019 /* MyPlant/MyPlant.xcdatamodeld in Sources */,
+				DA0040 /* MyPlant/Views/CareView.swift in Sources */,
+				DA0042 /* MyPlant/Views/MainView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,8 +237,8 @@
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_SUSPICIOUS_IMPLICIT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
@@ -299,8 +300,8 @@
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
 				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
 				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_SUSPICIOUS_IMPLICIT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
@@ -336,6 +337,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = DZ8F795T6V;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifestType = UIApplicationSupportsMultipleScenes;
@@ -364,6 +366,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = DZ8F795T6V;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifestType = UIApplicationSupportsMultipleScenes;
@@ -387,20 +390,20 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		DA000037 /* Build configuration list for PBXProject "MyPlant" */ = {
+		DA000033 /* Build configuration list for PBXNativeTarget "MyPlant" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				DA000038,
-				DA000039,
+				DA100040 /* Debug */,
+				DA100041 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		DA000033 /* Build configuration list for PBXNativeTarget "MyPlant" */ = {
+		DA000037 /* Build configuration list for PBXProject "MyPlant" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				DA100040,
-				DA100041,
+				DA000038 /* Debug */,
+				DA000039 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -408,21 +411,15 @@
 /* End XCConfigurationList section */
 
 /* Begin XCVersionGroup section */
-		DA000020 /* MyPlant.xcdatamodeld */ = {
+		DA000020 /* MyPlant/MyPlant.xcdatamodeld */ = {
 			isa = XCVersionGroup;
 			children = (
-				DA000042,
+				DA000042 /* MyPlant.xcdatamodel */,
 			);
-			currentVersion = DA000042;
+			currentVersion = DA000042 /* MyPlant.xcdatamodel */;
 			path = MyPlant/MyPlant.xcdatamodeld;
 			sourceTree = SOURCE_ROOT;
 			versionGroupType = wrapper.xcdatamodel;
-		};
-		DA000042 /* MyPlant.xcdatamodel */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = wrapper.xcdatamodel;
-			path = MyPlant.xcdatamodel;
-			sourceTree = "<group>";
 		};
 /* End XCVersionGroup section */
 	};
