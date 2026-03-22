@@ -2,6 +2,37 @@ import SwiftUI
 
 struct ContentView: View {
     @StateObject var viewModel = PlantViewModel()
+    @State private var selectedTab = 0
+    
+    var body: some View {
+        ZStack {
+            TabView(selection: $selectedTab) {
+                // Home Tab
+                HomeView(viewModel: viewModel)
+                    .tabItem {
+                        Image(systemName: "house.fill")
+                        Text("Home")
+                    }
+                    .tag(0)
+                
+                // Care Tab
+                CareView(viewModel: viewModel)
+                    .tabItem {
+                        Image(systemName: "leaf.fill")
+                        Text("Care")
+                    }
+                    .tag(1)
+            }
+            .accentColor(.green)
+        }
+        .onAppear {
+            UITabBar.appearance().backgroundColor = UIColor(.systemBackground)
+        }
+    }
+}
+
+struct HomeView: View {
+    @ObservedObject var viewModel: PlantViewModel
     @State private var showingAddPlant = false
     
     var body: some View {

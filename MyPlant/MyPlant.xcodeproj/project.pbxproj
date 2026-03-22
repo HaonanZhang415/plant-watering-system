@@ -17,6 +17,8 @@
 		DA0017 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000018; };
 		DA0019 /* MyPlant.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = DA000020; };
 		DA0021 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DA000022; };
+		DA0040 /* CareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000041; };
+		DA0042 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA000043; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,6 +34,8 @@
 		DA000018 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Services/NotificationManager.swift; sourceTree = SOURCE_ROOT; };
 		DA000020 /* MyPlant.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodeld; path = MyPlant/MyPlant.xcdatamodeld; sourceTree = SOURCE_ROOT; };
 		DA000022 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = MyPlant/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		DA000041 /* CareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/CareView.swift; sourceTree = SOURCE_ROOT; };
+		DA000043 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyPlant/Views/MainView.swift; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,6 +86,8 @@
 				DA000006,
 				DA000008,
 				DA000010,
+				DA000041,
+				DA000043,
 			);
 			path = Views;
 			sourceTree = SOURCE_ROOT;
@@ -189,6 +195,8 @@
 				DA0015,
 				DA0017,
 				DA0019,
+				DA0040,
+				DA0042,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

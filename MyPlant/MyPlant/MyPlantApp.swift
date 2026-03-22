@@ -6,7 +6,7 @@ struct MyPlantApp: App {
     
     var body: some Scene {
         WindowGroup {
-            MainView()
+            ContentView()
                 .environment(\.managedObjectContext, coreDataManager.container.viewContext)
         }
     }
