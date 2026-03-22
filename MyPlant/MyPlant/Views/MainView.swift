@@ -26,7 +26,7 @@ struct MainView: View {
             .accentColor(.green)
         }
         .onAppear {
-            UITabBar.appearance().backgroundColor = UIColor(.systemBackground)
+            UITabBar.appearance().backgroundColor = .systemBackground
         }
     }
 }
@@ -37,129 +37,127 @@ struct HomeTabView: View {
     
     var body: some View {
         ZStack(alignment: .topLeading) {
-            // Full screen background - extends under Dynamic Island and home indicator
-            Color(.systemBackground)
-                .ignoresSafeArea()
-            
-            VStack(spacing: 0) {
-                // Title bar - respects top safe area (below Dynamic Island)
-                HStack {
-                    Text("MyPlant")
-                        .font(.title)
-                        .fontWeight(.bold)
-                    Spacer()
-                    Button(action: { showingAddPlant = true }) {
-                        Image(systemName: "plus")
-                            .font(.headline)
-                            .foregroundColor(.blue)
-                    }
-                }
-                .padding()
-                .padding(.top, 8)
+                // Full screen background - extends under Dynamic Island and home indicator
+                Color(.systemBackground)
+                    .ignoresSafeArea()
                 
-                // Main content - fills remaining space
-                if viewModel.plants.isEmpty {
-                    VStack(spacing: 30) {
-                        Spacer()
-                        
-                        // Plant pot illustration
-                        VStack(spacing: 0) {
-                            // Plant leaves
-                            VStack(spacing: 8) {
-                                HStack(spacing: 12) {
-                                    LeafShape()
-                                        .fill(Color.green.opacity(0.8))
-                                        .frame(width: 20, height: 40)
-                                        .rotationEffect(.degrees(-25))
-                                    
-                                    LeafShape()
-                                        .fill(Color.green)
-                                        .frame(width: 24, height: 50)
-                                    
-                                    LeafShape()
-                                        .fill(Color.green.opacity(0.8))
-                                        .frame(width: 20, height: 40)
-                                        .rotationEffect(.degrees(25))
-                                }
-                                .frame(height: 60)
-                            }
-                            
-                            // Soil
-                            RoundedRectangle(cornerRadius: 8)
-                                .fill(Color(red: 0.6, green: 0.4, blue: 0.2))
-                                .frame(height: 15)
-                            
-                            // Pot
-                            VStack(spacing: 0) {
-                                RoundedRectangle(cornerRadius: 12)
-                                    .fill(LinearGradient(
-                                        gradient: Gradient(colors: [
-                                            Color(red: 0.9, green: 0.6, blue: 0.3),
-                                            Color(red: 0.85, green: 0.55, blue: 0.25)
-                                        ]),
-                                        startPoint: .topLeading,
-                                        endPoint: .bottomTrailing
-                                    ))
-                                    .frame(height: 80)
-                            }
-                        }
-                        .frame(width: 120, height: 180)
-                        
-                        Text("No Plants Yet")
-                            .font(.title2)
+                VStack(spacing: 0) {
+                    // Title bar - respects top safe area (below Dynamic Island)
+                    HStack {
+                        Text("MyPlant")
+                            .font(.title)
                             .fontWeight(.bold)
-                        
-                        Text("Add your first plant to get started!")
-                            .foregroundColor(.gray)
-                        
-                        Button(action: { showingAddPlant = true }) {
-                            Text("Add Plant")
-                                .font(.headline)
-                                .foregroundColor(.white)
-                                .frame(maxWidth: .infinity)
-                                .padding()
-                                .background(Color.green)
-                                .cornerRadius(10)
-                        }
-                        .padding(.horizontal, 40)
-                        
                         Spacer()
+                        Button(action: { showingAddPlant = true }) {
+                            Image(systemName: "plus")
+                                .font(.headline)
+                                .foregroundColor(.blue)
+                        }
                     }
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-                } else {
-                    List {
-                        Section(header: Text("Needs Watering Soon")) {
-                            let needsWatering = viewModel.plants.filter { $0.daysUntilWatering <= 2 }
-                            if needsWatering.isEmpty {
-                                Text("All plants are hydrated!")
-                                    .foregroundColor(.green)
-                            } else {
-                                ForEach(needsWatering) { plant in
+                    .padding()
+                    .padding(.top, 8)
+                    
+                    // Main content - fills remaining space
+                    if viewModel.plants.isEmpty {
+                        VStack(spacing: 30) {
+                            Spacer()
+                            
+                            // Plant pot illustration
+                            VStack(spacing: 0) {
+                                // Plant leaves
+                                VStack(spacing: 8) {
+                                    HStack(spacing: 12) {
+                                        MainLeafShape()
+                                            .fill(Color.green.opacity(0.8))
+                                            .frame(width: 20, height: 40)
+                                            .rotationEffect(.degrees(-25))
+                                        
+                                        MainLeafShape()
+                                            .fill(Color.green)
+                                            .frame(width: 24, height: 50)
+                                        
+                                        MainLeafShape()
+                                            .fill(Color.green.opacity(0.8))
+                                            .frame(width: 20, height: 40)
+                                            .rotationEffect(.degrees(25))
+                                    }
+                                    .frame(height: 60)
+                                }
+                                
+                                // Soil
+                                RoundedRectangle(cornerRadius: 8)
+                                    .fill(Color(red: 0.6, green: 0.4, blue: 0.2))
+                                    .frame(height: 15)
+                                
+                                // Pot
+                                VStack(spacing: 0) {
+                                    RoundedRectangle(cornerRadius: 12)
+                                        .fill(LinearGradient(
+                                            gradient: Gradient(colors: [
+                                                Color(red: 0.9, green: 0.6, blue: 0.3),
+                                                Color(red: 0.85, green: 0.55, blue: 0.25)
+                                            ]),
+                                            startPoint: .topLeading,
+                                            endPoint: .bottomTrailing
+                                        ))
+                                        .frame(height: 80)
+                                }
+                            }
+                            .frame(width: 120, height: 180)
+                            
+                            Text("No Plants Yet")
+                                .font(.title2)
+                                .fontWeight(.bold)
+                            
+                            Text("Add your first plant to get started!")
+                                .foregroundColor(.gray)
+                            
+                            Button(action: { showingAddPlant = true }) {
+                                Text("Add Plant")
+                                    .font(.headline)
+                                    .foregroundColor(.white)
+                                    .frame(maxWidth: .infinity)
+                                    .padding()
+                                    .background(Color.green)
+                                    .cornerRadius(10)
+                            }
+                            .padding(.horizontal, 40)
+                            
+                            Spacer()
+                        }
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    } else {
+                        List {
+                            Section(header: Text("Needs Watering Soon")) {
+                                let needsWatering = viewModel.plants.filter { $0.daysUntilWatering <= 2 }
+                                if needsWatering.isEmpty {
+                                    Text("All plants are hydrated!")
+                                        .foregroundColor(.green)
+                                } else {
+                                    ForEach(needsWatering) { plant in
+                                        PlantListItemView(plant: plant, viewModel: viewModel)
+                                    }
+                                }
+                            }
+                            
+                            Section(header: Text("All Plants")) {
+                                ForEach(viewModel.plants) { plant in
                                     PlantListItemView(plant: plant, viewModel: viewModel)
                                 }
                             }
                         }
-                        
-                        Section(header: Text("All Plants")) {
-                            ForEach(viewModel.plants) { plant in
-                                PlantListItemView(plant: plant, viewModel: viewModel)
-                            }
-                        }
+                        .listStyle(.insetGrouped)
                     }
-                    .listStyle(.insetGrouped)
                 }
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .ignoresSafeArea()
         .sheet(isPresented: $showingAddPlant) {
             AddPlantView(viewModel: viewModel, isPresented: $showingAddPlant)
         }
     }
 }
 
-struct LeafShape: Shape {
+struct MainLeafShape: Shape {
     func path(in rect: CGRect) -> Path {
         var path = Path()
         let width = rect.width
