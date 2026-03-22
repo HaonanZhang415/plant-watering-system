@@ -6,12 +6,12 @@ struct ContentView: View {
     
     var body: some View {
         ZStack(alignment: .topLeading) {
-            // Full screen background
+            // Full screen background - extends under Dynamic Island and home indicator
             Color(.systemBackground)
                 .ignoresSafeArea()
             
             VStack(spacing: 0) {
-                // Title bar
+                // Title bar - respects top safe area (below Dynamic Island)
                 HStack {
                     Text("MyPlant")
                         .font(.title)
@@ -24,8 +24,9 @@ struct ContentView: View {
                     }
                 }
                 .padding()
+                .padding(.top, 8)
                 
-                // Main content
+                // Main content - fills remaining space
                 if viewModel.plants.isEmpty {
                     VStack(spacing: 30) {
                         Spacer()
@@ -117,9 +118,10 @@ struct ContentView: View {
                     .listStyle(.insetGrouped)
                 }
             }
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .ignoresSafeArea(edges: [.bottom])
+        .ignoresSafeArea()
         .sheet(isPresented: $showingAddPlant) {
             AddPlantView(viewModel: viewModel, isPresented: $showingAddPlant)
         }
