@@ -30,29 +30,25 @@ MyPlant/
 - **Xcode 15.0+**
 - **iOS 14.0+** deployment target
 
-## Quick Start
+## Quick Start (2 Simple Steps!)
 
-### Open the Project
+### 1️⃣ Open the Project
+
+The Xcode project is already configured and included in the repo. Just open it:
 
 ```bash
-# From terminal
 open MyPlant/MyPlant.xcodeproj
-
-# Or open in Xcode normally: File → Open
-
 ```
 
-### Select Device/Simulator
+Or double-click `MyPlant/MyPlant.xcodeproj` in Finder.
 
-At the top of Xcode, click the device selector (next to the Play button) and choose:
-- iPhone 15 Simulator (or latest available)
-- Your connected iOS device
+### 2️⃣ Build and Run
 
-### Build and Run
+In Xcode:
+1. Select your target at the top (iPhone Simulator recommended)
+2. Press `Cmd + R` or click the Play button (▶)
 
-Press `Cmd + R` or click the Play button (▶)
-
-✅ **Done!** The app builds and launches.
+✅ **That's it!** The app builds and launches automatically.
 
 ---
 
