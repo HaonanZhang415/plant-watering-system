@@ -5,7 +5,7 @@ struct ContentView: View {
     @State private var showingAddPlant = false
     
     var body: some View {
-        NavigationStack {
+        NavigationView {
             ZStack {
                 if viewModel.plants.isEmpty {
                     VStack(spacing: 20) {

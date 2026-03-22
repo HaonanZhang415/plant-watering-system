@@ -10,7 +10,7 @@ struct AddPlantView: View {
     @State private var notes = ""
     
     var body: some View {
-        NavigationStack {
+        NavigationView {
             Form {
                 Section(header: Text("Plant Information")) {
                     TextField("Plant Name", text: $plantName)

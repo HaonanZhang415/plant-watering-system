@@ -1,5 +1,6 @@
 import UserNotifications
 import Foundation
+import UIKit
 
 class NotificationManager {
     static let shared = NotificationManager()

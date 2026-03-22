@@ -3,7 +3,7 @@ import SwiftUI
 struct PlantDetailView: View {
     let plant: Plant
     @ObservedObject var viewModel: PlantViewModel
-    @Environment(\.dismiss) var dismiss
+    @Environment(\.presentationMode) var presentationMode
     @State private var isEditing = false
     @State private var editedName = ""
     @State private var editedLocation = ""
@@ -66,9 +66,11 @@ struct PlantDetailView: View {
                     Button(action: { viewModel.waterPlant(plant) }) {
                         Label("Water Now", systemImage: "waterdrop.fill")
                             .frame(maxWidth: .infinity)
+                            .padding()
+                            .foregroundColor(.white)
+                            .background(Color.green)
+                            .cornerRadius(8)
                     }
-                    .buttonStyle(.borderedProminent)
-                    .tint(.green)
                 }
             }
             
@@ -101,12 +103,13 @@ struct PlantDetailView: View {
             }
             
             Section {
-                Button(role: .destructive) {
+                Button(action: {
                     viewModel.deletePlant(plant)
-                    dismiss()
-                } label: {
+                    presentationMode.wrappedValue.dismiss()
+                }) {
                     Label("Delete Plant", systemImage: "trash")
                         .frame(maxWidth: .infinity)
+                        .foregroundColor(.red)
                 }
             }
         }
@@ -146,7 +149,7 @@ struct PlantDetailView: View {
         wateringFrequencyDays: 7,
         lastWateredDate: Date(timeIntervalSinceNow: -3 * 24 * 3600)
     )
-    NavigationStack {
+    NavigationView {
         PlantDetailView(plant: examplePlant, viewModel: PlantViewModel())
     }
 }

@@ -1,18 +1,6 @@
 import Foundation
 import CoreData
 
-@objc(PlantEntity)
-class PlantEntity: NSManagedObject, Identifiable {
-    @NSManaged var id: UUID
-    @NSManaged var name: String
-    @NSManaged var type: String
-    @NSManaged var location: String
-    @NSManaged var wateringFrequencyDays: Int32
-    @NSManaged var lastWateredDate: Date
-    @NSManaged var createdDate: Date
-    @NSManaged var notes: String?
-}
-
 struct Plant: Identifiable, Codable {
     var id: UUID
     var name: String

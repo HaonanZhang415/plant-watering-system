@@ -43,13 +43,13 @@ class CoreDataManager {
             let entities = try context.fetch(request)
             return entities.map { entity in
                 Plant(
-                    id: entity.id,
-                    name: entity.name,
-                    type: entity.type,
-                    location: entity.location,
+                    id: entity.id ?? UUID(),
+                    name: entity.name ?? "Unknown Plant",
+                    type: entity.type ?? "Unknown Type",
+                    location: entity.location ?? "Unknown Location",
                     wateringFrequencyDays: Int(entity.wateringFrequencyDays),
-                    lastWateredDate: entity.lastWateredDate,
-                    createdDate: entity.createdDate,
+                    lastWateredDate: entity.lastWateredDate ?? Date(),
+                    createdDate: entity.createdDate ?? Date(),
                     notes: entity.notes
                 )
             }
