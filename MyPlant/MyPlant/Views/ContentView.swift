@@ -60,7 +60,6 @@ struct ContentView: View {
                     .listStyle(.insetGrouped)
                 }
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
             .navigationTitle("MyPlant")
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
@@ -74,6 +73,8 @@ struct ContentView: View {
                 AddPlantView(viewModel: viewModel, isPresented: $showingAddPlant)
             }
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .ignoresSafeArea()
     }
 }
 
