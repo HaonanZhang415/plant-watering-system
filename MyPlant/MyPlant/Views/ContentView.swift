@@ -7,8 +7,12 @@ struct ContentView: View {
     var body: some View {
         NavigationView {
             ZStack {
+                Color(.systemBackground)
+                    .ignoresSafeArea()
+                
                 if viewModel.plants.isEmpty {
                     VStack(spacing: 20) {
+                        Spacer()
                         Image(systemName: "leaf.fill")
                             .font(.system(size: 60))
                             .foregroundColor(.green)
@@ -30,7 +34,9 @@ struct ContentView: View {
                                 .cornerRadius(10)
                         }
                         .padding(.horizontal, 40)
+                        Spacer()
                     }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else {
                     List {
                         Section(header: Text("Needs Watering Soon")) {
@@ -54,6 +60,7 @@ struct ContentView: View {
                     .listStyle(.insetGrouped)
                 }
             }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
             .navigationTitle("MyPlant")
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
